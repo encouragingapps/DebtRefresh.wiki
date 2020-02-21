@@ -4,6 +4,13 @@ Consumer debt is not always an easy thing to manage.  The goal of this applicati
 
 Goals of this Project:
 
+* Credit Card Debt at Glance
+* Generate Debt Snowball Payoff Schedule
 * Understand Credit Card Rewards
-* Payoff Schedule Reports
-* Debt Snowball Reports
+
+Technologies Used:
+* Asp.Net MVC Core 3.1
+* .Net Core 3.1
+* VueJs 2.6
+* AutoFaq
+
